@@ -1,4 +1,3 @@
-
 import config
 
 def ocupacao_positiva(ocupadas):
@@ -40,4 +39,22 @@ def pedir_horas():
                 valido = True
         finally:
             print("---------------------------------")
-        return horas
+    return horas
+
+
+def pedir_texto(mensagem):
+    texto = ""
+    while texto == "":
+        texto = input(mensagem).strip()
+        if texto == "":
+            print("Esse campo não pode ficar vazio")
+    return texto
+
+
+def pedir_placa(mensagem):
+    placa = ""
+    while placa == "" or len(placa) > 8:
+        placa = input(mensagem).strip().upper()
+        if placa == "" or len(placa) > 8:
+            print("Placa inválida, use no máximo 8 caracteres")
+    return placa

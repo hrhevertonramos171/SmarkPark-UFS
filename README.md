@@ -47,4 +47,19 @@ O SmartPark é um sistema simples de controle de estacionamento desenvolvido par
 - Rodar o arquivo no main.py
 - Usar menu com as opções de acordo com o desejado
 
-.
+## Banco de dados (MySQL)
+
+O SmartPark guarda os veículos estacionados (modelo e placa) e o histórico de entradas e saídas no MySQL.
+
+- Requisitos: MySQL Server e `pip install mysql-connector-python`
+- Abrir o MySQL Workbench e rodar o arquivo `banco.sql` (cria o banco `db_smartpark` e as tabelas `tb_veiculos` e `movimentacoes`)
+- No arquivo `banco.py`, trocar `"sua_senha"` pela senha do usuário root do MySQL
+- `banco.py`: conexão com o banco
+- `veiculos.py`: funções que inserem, buscam, listam, atualizam e deletam veículos e salvam as movimentações
+
+Novas opções do menu:
+
+- 1 - Entrada: pede modelo e placa e salva o veículo no banco
+- 2 - Saída: pede a placa, calcula o valor e remove o veículo do banco
+- 7 - Listar veículos estacionados
+- 8 - Atualizar dados de um veículo

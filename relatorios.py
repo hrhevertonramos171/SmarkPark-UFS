@@ -1,4 +1,3 @@
-
 import financeiro as fin
 import config
 
@@ -73,13 +72,16 @@ def mostrar_resumo_final(entradas, saidas, faturamento):
     print("Obrigado por usar o SmartPark! Até a próxima!")
 
 
-
-
-
-
-
-
-
+def mostrar_veiculos(lista):
+    print("-------- VEÍCULOS ESTACIONADOS --------")
+    print()
+    if len(lista) == 0:
+        print("Nenhum veículo estacionado")
+    else:
+        for veiculo in lista:
+            print("ID:", veiculo[0], "| Modelo:", veiculo[1], "| Placa:", veiculo[2])
+    print()
+    print("---------------------------------------")
 
 
 
